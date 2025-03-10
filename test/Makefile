@@ -5,7 +5,12 @@
 SIM ?= icarus
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = project.v
+PROJECT_SOURCES = project.v hvsync_generator.v
+PROJECT_SOURCES += layer_a/layer_a.v
+PROJECT_SOURCES += layer_b/layer_b.v
+PROJECT_SOURCES += layer_c/layer_c.v
+PROJECT_SOURCES += layer_d/layer_d.v
+PROJECT_SOURCES += layer_e/layer_e.v
 
 ifneq ($(GATES),yes)
 
